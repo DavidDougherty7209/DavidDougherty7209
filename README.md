@@ -1,16 +1,41 @@
-## Hi there 👋
+# Hi all, I'm DavidDougherty7209
 
-<!--
-**DavidDougherty7209/DavidDougherty7209** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Platform engineer who enjoys indie games and 3D printing
 
-Here are some ideas to get you started:
+> Hey all! Programmer — Python — learning Spanish — yoga ✨ 🎧
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### These days
+
+- 📚 Learning TypeScript and Swift
+- 📍 Around Los Angeles, USA
+- 🧪 Exploring open source
+
+### A few things about me
+
+- 🔭 Currently building a Rust rewrite of something
+- 🌱 Learning Ukrainian and Latvian
+- 📍 Based in Los Angeles, USA
+
+### Beyond code
+
+- Loves meditation
+- Collecting hobbies faster than time
+
+### Random fact
+
+- ⚡ I think naming things is the hard part.
+
+### Daily drivers
+
+- Go & Docker
+- Zig
+- Bash
+- Python, Go & Rust
+- Java
+- Python & Django
+
+### Spoken languages
+
+- Conversational English
+
+_Always happy to talk shop._
